@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <title>Custom Slider</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="title">Image Carousel</h1>
+      <div class="slider__container">
+        <div class="slider">
+          <div class="slider__track" id="slider-track">
+            <div class="slide active">
+              <img src="/img/image-1.png" alt="" class="slide__img" />
+            </div>
+            <div class="slide">
+              <img src="/img/image-2.png" alt="" class="slide__img" />
+            </div>
+            <div class="slide">
+              <img src="/img/image-3.png" alt="" class="slide__img" />
+            </div>
+            <div class="slide">
+              <img src="/img/image-4.png" alt="" class="slide__img" />
+            </div>
+            <div class="slide">
+              <img src="/img/image-5.png" alt="" class="slide__img" />
+            </div>
+            <div class="slide">
+              <img src="/img/image-6.png" alt="" class="slide__img" />
+            </div>
+            <div class="slide empty"></div>
+          </div>
+
+          <button class="slider__arrow slider__arrow_prev" id="prev-btn">
+            <i class="fa-duotone fa-solid fa-angle-left"></i>
+          </button>
+          <button class="slider__arrow slider__arrow_next" id="next-btn">
+            <i class="fa-duotone fa-solid fa-angle-right"></i>
+          </button>
+
+          <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+
+          <button class="follow-btn">Follow</button>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
